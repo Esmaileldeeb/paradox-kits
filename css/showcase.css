@@ -1,0 +1,23 @@
+/* Customer showcase: additions to the Hub's css/app.css */
+html, body { height: auto; }
+.topbar { flex-wrap: nowrap; }
+.btn.wa { background: #0b7a43; border-color: transparent; color: #fff; } .btn.wa:hover { background: #096337; }
+.ask-bar { display: none; }
+.show-facts { font-weight: 700; margin: 16px 0 !important; }
+.show-kit .kit-head { grid-template-columns: minmax(0, 1fr); }
+.show-h { font-size: 26px; margin: 44px 0 14px; }
+.show-levels { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; align-items: start; }
+.show-levels p { color: var(--muted); } .show-levels ol, .show-levels ul { padding-inline-start: 22px; margin: 0 0 12px; } .show-levels li { margin-bottom: 4px; }
+.show-levels summary { cursor: pointer; font-weight: 700; color: var(--accent); padding: 6px 0; }
+.show-next { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 34px; }
+.show-hub { display: grid; grid-template-columns: 1fr 1.4fr; gap: 34px; align-items: center; margin-top: 60px; background: #0e2a4e; color: #fff; border-radius: 22px; padding: 34px; }
+.show-hub h2 { font-size: 28px; } .show-hub p { color: #d3e1f0; font-size: 17px; } .show-hub img { width: 100%; height: auto; border-radius: 12px; display: block; }
+#foot { display: flex; flex-wrap: wrap; gap: 6px 22px; justify-content: center; padding: 26px 20px 34px; color: var(--muted); font-size: 15px; } #foot a { color: var(--accent); }
+@media (max-width: 900px) {
+  .hero-in { padding-top: 18px; } .show-hub { grid-template-columns: minmax(0, 1fr); padding: 22px; gap: 20px; margin-top: 40px; }
+  .v3 { grid-template-rows: 50vh auto auto; border-radius: 16px; } .v3-list { max-height: 200px; } #v3Full { display: none; }
+  .circuit-scroll { padding: 10px; border-radius: 16px; } .circuit-scroll .circuit { min-width: 680px; } .wire-list { display: none; }
+  .show-kit .kit-head .wa, .hero .wa { display: none; }
+  .ask-bar { display: flex; position: fixed; inset-inline: 14px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 40; padding: 13px; font-size: 17px; box-shadow: 0 8px 24px rgba(14,42,78,.35); }
+  #foot { padding-bottom: 100px; }
+}
